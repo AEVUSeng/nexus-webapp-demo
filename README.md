@@ -1,6 +1,6 @@
 # NEXUS · Plant Operations demo
 
-[Open the engineering lab](https://aevuseng.github.io/nexus-webapp-demo/lab/) · [Open the plant demo](https://aevuseng.github.io/nexus-webapp-demo/)
+[Open the engineering lab on Render](https://nexus-lab-demo.onrender.com/lab/) · [GitHub Pages mirror](https://aevuseng.github.io/nexus-webapp-demo/lab/) · [Open the plant demo](https://aevuseng.github.io/nexus-webapp-demo/)
 
 The engineering lab opens a 48-cell dashboard with a fictional roster. Search for PXI and select D107 to see NI LabVIEW and its PXI chassis. Open the Run Monitor to inspect test steps, recording channels and time remaining. Each cell and run view has a link you can share.
 
