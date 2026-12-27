@@ -1,8 +1,8 @@
 # NEXUS · Plant Operations demo
 
-[Open the engineering lab on Render](https://nexus-lab-demo.onrender.com/lab/) · [GitHub Pages mirror](https://aevuseng.github.io/nexus-webapp-demo/lab/) · [Open the plant demo](https://aevuseng.github.io/nexus-webapp-demo/)
+[Open the engineering lab](https://demo.aevusnexus.com/lab/) · [Open the plant demo](https://demo.aevusnexus.com/) · [GitHub Pages mirror](https://aevuseng.github.io/nexus-webapp-demo/lab/)
 
-The engineering lab opens a 48-cell dashboard with a fictional roster. Search for PXI and select D107 to see NI LabVIEW and its PXI chassis. Open the Run Monitor to inspect test steps, recording channels and time remaining. Each cell and run view has a link you can share.
+The engineering lab shows 12 simulated cells. Select a cell with a channel warning and open the run monitor. Expand channel details to find the missing reading. Share a link to any cell or run.
 
 The plant demo uses simulated boxes and browser storage. Use the **Test guide** at the top to try the plant map, assign agents, add stations and restore a previous version. **Reset demo** restores the sample plant in this browser.
 
